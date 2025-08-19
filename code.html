@@ -1,0 +1,290 @@
+y, or Vercel – just upload this single HTML file.
+  -->
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Midknight Mc – Official Website</title>
+  <meta name="description" content="The official website for Your YouTube Channel: latest videos, playlists, about info, and ways to connect." />
+  <meta name="theme-color" content="#111827" />
+  <meta property="og:title" content="Your YouTube Channel – Official Website" />
+  <meta property="og:description" content="Watch our latest videos, explore playlists, and connect with us." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/banner.jpg" />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Tailwind CSS CDN (no build step needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config (optional): extend with a brand color
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc',
+              400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+              800: '#3730a3', 900: '#312e81'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+    /* Hide scrollbars on video grids for a cleaner look on small screens */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+  <!-- ======= Top Bar ======= -->
+  <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/60 dark:supports-[backdrop-filter]:bg-slate-900/50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="flex items-center gap-3 group">
+          <!-- Replace with your logo if you have one -->
+          <svg class="h-9 w-9 text-brand-600 group-hover:scale-105 transition" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M10 3.2c1.3-.5 2.7-.5 4 0l5.8 2.2c1 .4 1.7 1.4 1.7 2.5v7.2c0 1.1-.7 2.1-1.7 2.5L14 20.8c-1.3.5-2.7.5-4 0L4.2 18.6c-1-.4-1.7-1.4-1.7-2.5V8.9c0-1.1.7-2.1 1.7-2.5L10 3.2z"></path>
+          </svg>
+          <div>
+            <p class="font-extrabold tracking-tight leading-none">midknight_mc</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">@host.mc</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-
+        center gap-6 text-sm">
+          <a href="#videos" class="hover:text-brand-600">Videos</a>
+          <a href="#playlists" class="hover:text-brand-600">Playlists</a>
+          <a href="#about" class="hover:text-brand-600">About</a>
+          <a href="#contact" class="hover:text-brand-600">Contact</a>
+          <a href="" target="_blank" class="inline-flex items-center rounded-full bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700">Subscribe</a>
+          <button id="themeToggle" class="ml-2 rounded-full border px-3 py-2 text-xs hover:bg-slate-100 dark:hover:bg-slate-800" aria-pressed="false" title="Toggle theme">🌗</button>
+        </nav>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-md p-2 hover:bg-slate-100 dark:hover:bg-slate-800" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 dark:border-slate-800">
+      <div class="space-y-1 px-4 py-4">
+        <a href="#videos" class="block px-3 py-2 rounded hover:bg-slate-100 dark:hover:bg-slate-800">Videos</a>
+        <a href="#playlists" class="block px-3 py-2 rounded hover:bg-slate-100 dark:hover:bg-slate-800">Playlists</a>
+        <a href="#about" class="block px-3 py-2 rounded hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
+        <a href="#contact" class="block px-3 py-2 rounded hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+        <a href="https://youtube.com/@midknight_mc?si=gkkLRL0AH3TggJ65" target="_blank" class="block px-3 py-2 rounded bg-brand-600 text-white text-center">Subscribe</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= Hero ======= -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-600 via-brand-700 to-slate-900"></div>
+    <!-- Optional banner image: replace src with your banner.jpg -->
+    <img src="banner.jpg" alt="Channel banner" class="absolute inset-0 -z-10 h-full w-full object-cover opacity-20"/>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center text-white">
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight">Welcome to <span class="whitespace-nowrap">Midknight MC</span></h1>
+      <p class="mt-4 text-base sm:text-lg text-white/80 max-w-2xl mx-auto">Movie reviews, breakdowns, and the latest from Marvel, DC, and Hollywood—fresh videos every week.</p>
+      <div class="mt-8 flex items-center justify-center gap-3 flex-wrap">
+        <a href="#videos" class="rounded-full bg-white/90 text-slate-900 px-6 py-3 font-semibold hover:bg-white">Watch Latest</a>
+        <a href="https://www.youtube.com/@Midknight_mc/videos" target="_blank" class="rounded-full border border-white/70 px-6 py-3 font-semibold hover:bg-white/10">Subscribe on YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Latest Videos ======= -->
+  <section id="videos" class="py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4 flex-wrap">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Latest Videos</h2>
+        <!-- Replace UCxxxxxxxx with your Channel ID to show a dynamic embed (optional) -->
+        <!-- You can find your Channel ID at https://youtube.com/@midknight_mc?si=gkkLRL0AH3TggJ65 -->
+        <a class="text-sm text-brand-600 hover:underline" href=" https://youtube.com/@midknight_mc?si=gkkLRL0AH3TggJ65="_blank">Open on YouTube →</a>
+      </div>
+
+      <!-- Video grid: replace VIDEO_ID_1..6 with your real IDs -->
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="group">
+          <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+            <iframe class="h-full w-full" src="https://youtu.be/AVsz80jyA-8?si=950F0qMi_pjvhjq7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 class="mt-3 font-semibold group-hover:underline">Iron heart series trailer"நாசமா போச்சு"🤮 || Riri Williams " செய்த சம்பவங்கள் "🤬 #marvel #ironman</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">#coolfacts #coolinfo #curiosity #marvel #ironman #explore #thor #captainamerica #ironheart #msheu #enlightenment #rant
+#tamil #marveltamil #midknightmc.</p>
+        </article>
+        <article class="group">
+          <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+            <iframe class="h-full w-full" src="https://youtu.be/DyKYkFOdFgE?si=P27Cve93ZDlKexCq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 class="mt-3 font-semibold group-hover:underline">The Boys comic💀 #1 issue in தமிழ் | The Boys🔥 |#theboys #marvel #dco</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">#anime #naruto #video #marvel #viral #new #boruto #dc #manga #strangerthings #theboys #new #viral #video #viralvideo #new #tamil #anime 
+.</p>
+        </article>
+        <article class="group">
+          <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+            <iframe class="h-full w-full" src="https://www.youtube.com/embed/VIDEO_ID_3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 class="mt-3 font-semibold group-hover:underline">யார் இந்த Doctor Doom And God Doom ? | #marvel #doctordoom #new #ironman #tamil #new</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">#marvel #new #video #anime #theboys #dc #naruto #boruto #manga #strangerthings #new #tamil #doctordoom #ironman #marvel .</p>
+        </article>
+        <article class="group">
+          <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+            <iframe class="h-full w-full" src="https://youtu.be/pzVjesztCfw?si=advCko2JP4upu_ff" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 class="mt-3 font-semibold group-hover:underline">Video Title Four</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Short description or hook for the video.</p>
+        </article>
+        <article class="group">
+          <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+            <iframe class="h-full w-full" src="https://youtu.be/4ax4xxjVLOk?si=5gHxM_hPX4KY7aoM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 class="mt-3 font-semibold group-hover:underline">Uzumaki Anime Episode:1 Explanation in தமிழ் || 💀 #horrorstory #anime #tamil #video</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Uzumaki is a 2024 horror anime TV mini-series about a town where people are slowly driven insane by their obsession with spirals: </p>
+        </article>
+        <article class="group">
+          <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+            <iframe class="h-full w-full" src="https://youtube.com/shorts/IxYQfQ6Hcr8?si=lw058XPjEiGMwO-E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 class="mt-3 font-semibold group-hover:underline">Winter soldier குத்து!🦾 spider man and sentry say நீ நிருத்து?👊 Explanation #marvel #spiderman #mcu</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">இத கடைசி வரை பாருங்க! | Info Ulagam|தமிழ் Info in MINUTES_FACTS #shorts #tamil.</p>
+        </article>
+      </div>
+
+      <!-- Horizontal scroller (optional, mobile friendly) -->
+      <div class="mt-10 flex gap-4 overflow-x-auto no-scrollbar" aria-label="Quick links">
+        <a href="https://www.youtube.com/@Midknight_mc/videos" target="_blank" class="inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm hover:bg-slate-50 dark:hover:bg-slate-800">📺 Channel</a>
+        <a href="https://www.youtube.com/@Midknight_mc/shorts" target="_blank" class="inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm hover:bg-slate-50 dark:hover:bg-slate-800">🎬 Shorts</a>
+        <a href="https://www.youtube.com/@Midknight_mc/posts" target="_blank" class="inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm hover:bg-slate-50 dark:hover:bg-slate-800">🗨️ Community</a>
+        <a href="https://open.spotify.com/show/7xFoV4fMkPu5ns6nuZp64J?si=4qWuE4BKTBG5nJFhFR10IQ&nd=1&dlsi=2096b082540a45ec" target="_blank" class="inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm hover:bg-slate-50 dark:hover:bg-slate-800">⭐ Join</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Playlists ======= -->
+  <section id="playlists" class="py-16 sm:py-20 bg-slate-50 dark:bg-slate-900/40">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-4 flex-wrap">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Featured Playlists</h2>
+        <a class="text-sm text-brand-600 hover:underline" href="https://www.youtube.com/@Midknight_mc/playlists" target="_blank">All playlists →</a>
+      </div>
+      <!-- Replace PLxxxxxxxx with your Playlist ID -->
+      <div class="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+          <iframe class="h-full w-full" src="https://www.youtube.com/@Midknight_mc/" title="YouTube playlist player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="aspect-video overflow-hidden rounded-2xl shadow ring-1 ring-slate-200 dark:ring-slate-800">
+          <iframe class="h-full w-full" src="https://www.youtube.com/@Midknight_mc/playlists" title="YouTube playlist player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= About ======= -->
+  <section id="about" class="py-16 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">About the Channel</h2>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div class="md:col-span-2 space-y-4 text-slate-600 dark:text-slate-300">
+          <p>
+            Welcome! I break down movies and series from Marvel, DC, and Hollywood with spoiler-free reviews, detailed analyses, and fun facts. New videos every week.
+          </p>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>In-depth reviews & explanations</li>
+            <li>Top 10s, easter eggs, and timelines</li>
+            <li>Community polls & Q&A</li>
+          </ul>
+          <div class="pt-2">
+            <a href="https://www.youtube.com/@Midknight_mc/featured" target="_blank" class="inline-flex items-center rounded-full bg-brand-600 px-5 py-3 font-medium text-white hover:bg-brand-700">Subscribe Now</a>
+          </div>
+        </div>
+        <aside class="md:col-span-1">
+          <div class="rounded-2xl border p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-800">
+            <h3 class="font-semibold">Upload Schedule</h3>
+            <p class="mt-2 text-sm text-slate-500 dark:text-slate-400">Mon to sat · 4:30 PM (IST)</p>
+            <h3 class="mt-5 font-semibold">Milestones</h3>
+            <ul class="mt-2 text-sm text-slate-600 dark:text-slate-300 space-y-1">
+              <li>✅ 5,700 subscribers</li>
+              <li>🚀 190 videos</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Contact / Socials ======= -->
+  <section id="contact" class="py-16 sm:py-20 bg-slate-50 dark:bg-slate-900/40">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Connect</h2>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <a href="mailto:siyamsenju@gmail.com" class="group rounded-2xl border p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-800 hover:bg-white/60 dark:hover:bg-slate-800/40">
+          <div class="text-3xl">✉️</div>
+          <h3 class="mt-3 font-semibold">Email</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">siyamsenju@gmail.com</p>
+        </a>
+        <a href="https://www.instagram.com/midknight_mc/?igsh=a3phaHBoMmhzNjF0#" target="_blank" class="group rounded-2xl border p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-800 hover:bg-white/60 dark:hover:bg-slate-800/40">
+          <div class="text-3xl">📷</div>
+          <h3 class="mt-3 font-semibold">Instagram</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">@midknight_mc</p>
+        </a>
+        <a href="https://x.com/midknight_mc" target="_blank" class="group rounded-2xl border p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-800 hover:bg-white/60 dark:hover:bg-slate-800/40">
+          <div class="text-3xl">𝕏</div>
+          <h3 class="mt-3 font-semibold">X (Twitter)</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">@midknight_mc</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer class="border-t border-slate-200 dark:border-slate-800">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-500 dark:text-slate-400">© <span id="year"></span> Your YouTube Channel. All rights reserved.</p>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="#home" class="hover:underline">Back to top ↑</a>
+        <a href="https://www.youtube.com/@Midknight_mc/featured" target="_blank" class="hover:underline">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======= Scripts ======= -->
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Theme toggle (remembers choice)
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    const storedTheme = localStorage.getItem('theme');
+    if (storedTheme === 'dark' || (!storedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      root.classList.add('dark');
+      themeToggle.setAttribute('aria-pressed', 'true');
+    }
+    themeToggle.addEventListener('click', () => {
+      const isDark = root.classList.toggle('dark');
+      themeToggle.setAttribute('aria-pressed', String(isDark));
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  </script>
+
+  <!-- ======= How to customize (developer notes) =======
+    1) Replace @midknight_mc.
+    2) Replace UCxxxxxxxx with your Channel ID (https://www.youtube.com/@Midknight_mc/featured).
+    3) Replace VIDEO_ID_1..6 with real video IDs (https://youtu.be/AVsz80jyA-8?si=iC3AKGMx8yMCw5Pi)).
+    4) Replace PLxxxxxxxx with real Playlist IDs (https://www.youtube.com/@Midknight_mc/playlists).
+    5) Drop a banner.jpg (2000x800 or similar) in the same folder (optional).
+    6) Update social links and email in the Connect section.
+    7) Host on GitHub Pages, Netlif
